@@ -3,7 +3,7 @@
 SDK and `tjn` command line for [TheJobsNearMe](https://thejobsnearme.com/developers). No key needed, except for the tracker synced to your account.
 
 ```sh
-npm install -g https://thejobsnearme.com/downloads/thejobsnearme-0.3.0.tgz
+npm install -g thejobsnearme
 tjn search US engineer --location "Austin, Texas"
 ```
 

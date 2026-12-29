@@ -7,7 +7,7 @@ Job search, career guides, resume and cover letter tools and a job tracker from 
 
 ```sh
 pip install thejobsnearme
-npm install -g https://thejobsnearme.com/downloads/thejobsnearme-0.3.0.tgz
+npm install -g thejobsnearme
 tjn search US engineer --location "Austin, Texas"
 ```
 
