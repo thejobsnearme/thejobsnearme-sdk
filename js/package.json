@@ -1,0 +1,21 @@
+{
+  "name": "thejobsnearme",
+  "version": "0.3.0",
+  "description": "SDK and command line for TheJobsNearMe job search, career guides, writing and tracker tools",
+  "type": "module",
+  "exports": "./index.js",
+  "bin": {
+    "tjn": "bin/tjn.js"
+  },
+  "files": [
+    "index.js",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "homepage": "https://thejobsnearme.com/developers"
+}

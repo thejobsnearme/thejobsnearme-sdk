@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thejobsnearme"
+version = "0.3.0"
+description = "SDK for TheJobsNearMe job search and writing tools"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+urls = {Homepage = "https://thejobsnearme.com/developers"}
+
+[tool.setuptools]
+packages = ["thejobsnearme"]
